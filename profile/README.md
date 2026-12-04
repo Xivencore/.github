@@ -1,109 +1,105 @@
-## Hi there 👋
-
-<!--
-
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
 <div align="center">
 
-# XIVEN CO., LTD
+<img src="assets/banner.png" alt="Xiven Co., Ltd banner" width="100%" />
 
-### Construire l'avenir par la technologie.
+<br />
 
-**[Site officiel](https://xiven.org) · [GitHub](https://github.com/Xivencore) · [Contact](https://wa.me/noxcoredev)**
+<img src="assets/logo.png" alt="Xiven Co., Ltd logo" width="120" />
 
-Fondée en **octobre 2026** · Internationale · Open source
+<br />
+
+[![Website](https://img.shields.io/badge/Website-xiven.org-E1262F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xiven.org)
+[![Email](https://img.shields.io/badge/Email-contact%40xiven.org-E1262F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@xiven.org)
+[![GitHub](https://img.shields.io/badge/GitHub-Xivencore-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Xivencore)
+[![YouTube](https://img.shields.io/badge/YouTube-Xivenco-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Xivenco)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Xiven-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xiven-co-ltd-company-b04b11453)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029VbEB5hu1t90d1ThEHB1J)
+
+<br />
+
+![Visitors](https://komarev.com/ghpvc/?username=Xivencore&label=Profile+views&color=E1262F&style=flat-square)
 
 </div>
 
 ---
 
-## 🌌 À propos de Xiven
+## About Xiven
 
-**Xiven Co., Ltd** est une entreprise technologique internationale qui rassemble développeurs, innovateurs et créateurs numériques autour de projets modernes ayant un impact réel.
+<img align="right" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1200&color=E1262F&center=false&vCenter=true&width=520&lines=Global+remote-first+technology+company;Builder+community+across+borders;Web+%C2%B7+SaaS+%C2%B7+Mobile+%C2%B7+AI+%C2%B7+Cloud;Turning+ideas+into+real-impact+products" alt="Typing animation" />
 
-Nous fonctionnons comme une **équipe distribuée au-delà des frontières** — ingénieurs, profils produit, opérateurs et bâtisseurs de communautés — autour d'une même exigence : livrer des choses réellement utiles.
+Our mission is to build an environment where developers, designers and creators from around the world can learn, collaborate and ship products that make a real impact.
 
-> Notre mission est de donner à chaque profil les outils, la communauté et la responsabilité nécessaires pour grandir.
+Xiven Co., Ltd is a 100% online, remote-first organization. Our contributors work from several countries, and we build in the open whenever we can.
 
----
-
-## 🧠 Notre philosophie
-
-En partageant les connaissances, en nous soutenant mutuellement et en Embrace l'innovation, notre communauté aide chacun à progresser et à contribuer à des projets d'impact réel.
-
-Xiven est plus qu'une communauté de développeurs — c'est un **écosystème technologique en pleine croissance**, porté par la curiosité, la créativité et l'excellence.
+<br clear="right" />
 
 ---
 
-## 🛠️ Ce que nous faisons
+## What we do
 
-**Construire**
-Projets open source collaboratifs, outils et plateformes
-
-**Apprendre**
-Tutoriels, mentorat et connaissances partagées pour tous les niveaux
-
-**Lancer**
-Produits déployables, conçus pour la communauté tech mondiale
-
----
-
-## ⚡ Nos domaines
-
-| Domaine | Focus |
-|---|---|
-| **Web & SaaS** | Applications web, plateformes SaaS, APIs |
-| **Mobile** | Produits mobiles accessibles, protos rapides, Android & iOS |
-| **IA & Data** | Automatisation, assistants, analyse de données |
-| **Cloud & DevOps** | Infrastructure, CI/CD, observabilité, déploiements fiables |
-| **Cybersécurité** | Sécurité applicative, audits, culture de la vie privée |
-| **Product Design** | Interfaces claires, identité visuelle, recherche utilisateur |
-| **Open Source** | Projets publics, documentation, outils communautaires |
-| **Business & Finance** | Stratégie, finance, partenariats, modèles durables |
+| | Area | Focus |
+|:-:|:--|:--|
+| **Build** | Web and SaaS | Applications, platforms and APIs designed to scale |
+| **Build** | Mobile | Cross-platform and native apps |
+| **Build** | AI and Data | Models, pipelines and intelligent features |
+| **Build** | Cloud and DevOps | Infrastructure, automation and deployment |
+| **Launch** | Cybersecurity | Hardening, audits and secure-by-default design |
+| **Launch** | Product Design | Interfaces and user experience |
+| **Launch** | Open Source | Shared tools, libraries and bots |
 
 ---
 
-## ⭐ Nos valeurs
+## Tracks
 
-`Innovation` · `Excellence` · `Collaboration` · `Professionalisme` · `Respect`
+We welcome contributors in six tracks:
 
----
-
-## 🏢 L'équipe
-
-| | Rôle | Focus |
-|---|---|---|
-| **NoxCoreDev** | CEO · Fondateur | Vision, stratégie et culture. Automatisation, DevOps, applications web. |
-| **RenTech** | Co-fondateur | Direction communautaire, opérations, partenariats transfrontaliers. |
-| **Whizzy R.E.D** | CTO | Direction technique, infrastructure, standards d'ingénierie. |
-| **BlessDev Nexus** | CPO | Vision produit et expérience utilisateur, esprit bâtisseur. |
-| **S. Josephine** | CFO | Finances, budgets et ressources. |
-| **Dracula Dev** | Opérations | Opérations quotidiennes, équipes qui tournent. |
-| **JamesModz** | Promoteur | Visibilité de Xiven, croissance de la communauté. |
+1. **Developer**
+2. **Marketing**
+3. **Investor / Manager**
+4. **Product and Creation**
+5. **Operations and Finance**
+6. **Community and Partnerships**
 
 ---
 
-## 📬 Contact
+## Working with us
 
-| Canal | Lien |
-|---|---|
-| 🌐 Site officiel | [xiven.org](https://xiven.org) |
-| 🐙 GitHub | [github.com/Xivencore](https://github.com/Xivencore) |
-| 💬 WhatsApp | [wa.me/noxcoredev](https://wa.me/noxcoredev) |
-| 📝 Dev.to | [dev.to/noxcoredev](https://dev.to/noxcoredev) |
+- **Clients and partners:** send your project brief through the form on [xiven.org](https://xiven.org) or write to [contact@xiven.org](mailto:contact@xiven.org). We start with an online discovery call to define the scope.
+- **Joining the team:** visit the Recruitment page on [xiven.org](https://xiven.org), or write to [contact@xiven.org](mailto:contact@xiven.org).
+- **Contributing:** open an issue or a pull request in the relevant repository, and check its `LICENSE` file first.
 
 ---
+
+## Stats
 
 <div align="center">
 
-**© 2026 Xiven Co., Ltd** — Tous droits réservés.
-*Construire la technologie, ensemble.*
+<img src="https://github-readme-stats.vercel.app/api?username=Xivencore&show_icons=true&theme=dark&hide_border=true&bg_color=0a0a0c&title_color=E1262F&icon_color=E1262F" alt="GitHub stats" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xivencore&layout=compact&theme=dark&hide_border=true&bg_color=0a0a0c&title_color=E1262F" alt="Top languages" height="170" />
+
+</div>
+
+---
+
+## Repositories
+
+This repository is the entry point for Xiven. Each project lives in its own repository under [github.com/Xivencore](https://github.com/Xivencore).
+
+---
+
+## Connect
+
+<div align="center">
+
+[![Website](https://img.shields.io/badge/xiven.org-E1262F?style=flat-square&logo=googlechrome&logoColor=white)](https://xiven.org)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Xivencore)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@Xivenco)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xiven-co-ltd-company-b04b11453)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029VbEB5hu1t90d1ThEHB1J)
+[![Email](https://img.shields.io/badge/contact%40xiven.org-E1262F?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@xiven.org)
+
+<br />
+
+**Xiven Co., Ltd**, founded in 2026. Remote-first, worldwide.
 
 </div>
