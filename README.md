@@ -1,119 +1,97 @@
 <div align="center">
 
-# Xiven Co., Ltd
+# XIVEN CO., LTD
 
-### Building the future through technology.
+### Construire l'avenir par la technologie.
 
-**[Website](https://xiven.org) · [Portal](https://github.com/Xivencore) · [Founder](https://github.com/NoxCoreDev)**
+**[Site officiel](https://xiven.org) · [GitHub](https://github.com/Xivencore) · [Contact](https://wa.me/noxcoredev)**
 
-Founded in **October 2026** · International · Open source at heart
+Fondée en **octobre 2026** · Internationale · Open source
 
 </div>
 
 ---
 
-## About
+## 🌌 À propos de Xiven
 
-**Xiven Co., Ltd** is an international technology company where developers, innovators and digital creators come together to build modern projects with real impact.
+**Xiven Co., Ltd** est une entreprise technologique internationale qui rassemble développeurs, innovateurs et créateurs numériques autour de projets modernes ayant un impact réel.
 
-We operate as a **distributed team across borders** — engineers, product thinkers, operators and community builders — working on one shared standard: ship things that are actually useful.
+Nous fonctionnons comme une **équipe distribuée au-delà des frontières** — ingénieurs, profils produit, opérateurs et bâtisseurs de communautés — autour d'une même exigence : livrer des choses réellement utiles.
 
-> Our mission is to give every profile the tools, community and responsibility needed to grow.
+> Notre mission est de donner à chaque profil les outils, la communauté et la responsabilité nécessaires pour grandir.
 
 ---
 
-## What we help talent do
+## 🧠 Notre philosophie
 
-| | | |
+En partageant les connaissances, en nous soutenant mutuellement et en Embrace l'innovation, notre communauté aide chacun à progresser et à contribuer à des projets d'impact réel.
+
+Xiven est plus qu'une communauté de développeurs — c'est un **écosystème technologique en pleine croissance**, porté par la curiosité, la créativité et l'excellence.
+
+---
+
+## 🛠️ Ce que nous faisons
+
+**Construire**
+Projets open source collaboratifs, outils et plateformes
+
+**Apprendre**
+Tutoriels, mentorat et connaissances partagées pour tous les niveaux
+
+**Lancer**
+Produits déployables, conçus pour la communauté tech mondiale
+
+---
+
+## ⚡ Nos domaines
+
+| Domaine | Focus |
+|---|---|
+| **Web & SaaS** | Applications web, plateformes SaaS, APIs |
+| **Mobile** | Produits mobiles accessibles, protos rapides, Android & iOS |
+| **IA & Data** | Automatisation, assistants, analyse de données |
+| **Cloud & DevOps** | Infrastructure, CI/CD, observabilité, déploiements fiables |
+| **Cybersécurité** | Sécurité applicative, audits, culture de la vie privée |
+| **Product Design** | Interfaces claires, identité visuelle, recherche utilisateur |
+| **Open Source** | Projets publics, documentation, outils communautaires |
+| **Business & Finance** | Stratégie, finance, partenariats, modèles durables |
+
+---
+
+## ⭐ Nos valeurs
+
+`Innovation` · `Excellence` · `Collaboration` · `Professionalisme` · `Respect`
+
+---
+
+## 🏢 L'équipe
+
+| | Rôle | Focus |
 |---|---|---|
-| **01 — Learn** | Access to knowledge, mentorship and hands-on practice | *Apprendre* |
-| **02 — Collaborate** | Work with talented people beyond borders | *Collaborer* |
-| **03 — Innovate** | Turn ideas into products that solve real problems | *Innover* |
-| **04 — Build** | Deliver accessible solutions and contribute to open source | *Construire* |
+| **NoxCoreDev** | CEO · Fondateur | Vision, stratégie et culture. Automatisation, DevOps, applications web. |
+| **RenTech** | Co-fondateur | Direction communautaire, opérations, partenariats transfrontaliers. |
+| **Whizzy R.E.D** | CTO | Direction technique, infrastructure, standards d'ingénierie. |
+| **BlessDev Nexus** | CPO | Vision produit et expérience utilisateur, esprit bâtisseur. |
+| **S. Josephine** | CFO | Finances, budgets et ressources. |
+| **Dracula Dev** | Opérations | Opérations quotidiennes, équipes qui tournent. |
+| **JamesModz** | Promoteur | Visibilité de Xiven, croissance de la communauté. |
 
 ---
 
-## Expertise domains
+## 📬 Contact
 
-Eight complementary fields covering the full lifecycle of an international project.
-
-| Domain | Focus | Stack |
-|---|---|---|
-| **Web & SaaS** | Applications, platforms, APIs, fast and scalable experiences | React · Node · APIs |
-| **Mobile** | Accessible mobile products, fast prototypes, Android & iOS | Apps · UX · Cross-platform |
-| **AI & Data** | Automation, assistants, analysis, model integrations | AI · Python · Data |
-| **Cloud & DevOps** | Infrastructure, CI/CD, observability, reliable deployments | Cloud · Linux · CI/CD |
-| **Cybersecurity** | Security practices, app protection, privacy by design | Security · Audits · Privacy |
-| **Product Design** | Clear interfaces, visual identity, user research | UI · UX · Research |
-| **Open Source** | Public projects, documentation, community tools | Git · Docs · Community |
-| **Business & Finance** | Strategy, finance, partnerships, sustainable models | Finance · Strategy · Growth |
-
----
-
-## Our values
-
-**01** Innovation · **02** Excellence · **03** Collaboration · **04** Professionalism · **05** Respect
-
----
-
-## The team
-
-| | Role | Focus |
-|---|---|---|
-| **NoxCoreDev** | CEO · Founder | Vision, strategy and culture. Automation, DevOps, web applications. |
-| **RenTech** | Co-founder | Community direction, operations, cross-border partnerships. |
-| **Whizzy R.E.D** | CTO | Technical direction, infrastructure, engineering standards. |
-| **BlessDev Nexus** | CPO | Product vision and user experience, builder mindset across software and AI. |
-| **S. Josephine** | CFO | Finances, budgets and resources. |
-| **Dracula Dev** | Operations | Day-to-day operations, teams running smoothly. |
-| **JamesModz** | Promoter | Visibility, community growth. |
-
----
-
-## Open source projects
-
-| Project | Description | Stack |
-|---|---|---|
-| **NOXFREEMINIBOT** | Multi-device WhatsApp bot with pairing-code setup, MongoDB-backed sessions and a modular plugin system | Node.js · Baileys · MongoDB |
-| **Noxfreepanelbot** | Telegram bot for Pterodactyl panel management — coin system, referrals, server plans, admin panel | Node.js · MongoDB · Pterodactyl |
-| **NoxCoreDev-profile** | Developer portfolio | React · Tailwind · Vite |
-| **Noxhostingtheme** | Hosting platform theme | HTML · CSS · JS |
-
-Browse the full catalogue: **[github.com/NoxCoreDev](https://github.com/NoxCoreDev)**
-
----
-
-## Why join Xiven?
-
-- An international and supportive community
-- Real projects with measurable impact
-- Mentorship and continuous learning
-- Room to take responsibility
-- An open-source, collaborative culture
-
-We're open to **Engineering & IT, Product & Creative, Business & Growth, Operations & Finance, Community & Partnerships, Investment & Leadership** profiles — junior to senior. The ability to learn, collaborate and ship matters as much as the title.
-
----
-
-## Contributing
-
-Every domain in Xiven is shaped in the open. Pick a repository, open an issue, send a PR — or just start a conversation in the community channel. We review thoughtfully and reply.
-
----
-
-## Connect
-
-- **Website** — [xiven.org](https://xiven.org)
-- **GitHub** — [Xivencore](https://github.com/Xivencore) · [NoxCoreDev](https://github.com/NoxCoreDev)
-- **Telegram** — [t.me/nox_chh](https://t.me/nox_chh)
-- **Dev.to** — [dev.to/noxcoredev](https://dev.to/noxcoredev)
-- **WhatsApp** — [wa.me/noxcoredev](https://wa.me/noxcoredev)
+| Canal | Lien |
+|---|---|
+| 🌐 Site officiel | [xiven.org](https://xiven.org) |
+| 🐙 GitHub | [github.com/Xivencore](https://github.com/Xivencore) |
+| 💬 WhatsApp | [wa.me/noxcoredev](https://wa.me/noxcoredev) |
+| 📝 Dev.to | [dev.to/noxcoredev](https://dev.to/noxcoredev) |
 
 ---
 
 <div align="center">
 
-**© 2026 Xiven Co., Ltd — All rights reserved.**
-Built by the community.
+**© 2026 Xiven Co., Ltd** — Tous droits réservés.
+*Construire la technologie, ensemble.*
 
 </div>
