@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Xiven Co., Ltd banner" width="100%" />
+<img src="banner.png" alt="Xiven Co., Ltd banner" width="100%" />
 
 <br />
 
-<img src="assets/logo.png" alt="Xiven Co., Ltd logo" width="120" />
+<img src="logo.png" alt="Xiven Co., Ltd logo" width="120" />
 
 <br />
 
